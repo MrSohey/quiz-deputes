@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-10-13T13:36:46.986Z",
+  "fetchedAt": "2026-12-28T15:46:41.368Z",
   "deputies": [
     {
       "id": "793214",
@@ -770,18 +770,6 @@
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA840889"
     },
     {
-      "id": "796042",
-      "firstName": "Frédéric",
-      "lastName": "Boccaletti",
-      "aliases": [],
-      "group": "rn",
-      "department": "Var",
-      "constituency": 7,
-      "profession": "(85) - Personne diverse sans activité professionnelle de moins de 60 ans",
-      "difficulty": 2,
-      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA796042"
-    },
-    {
       "id": "841543",
       "firstName": "Jean",
       "lastName": "Bodart",
@@ -1014,7 +1002,7 @@
       "firstName": "Jorys",
       "lastName": "Bovet",
       "aliases": [],
-      "group": "rn",
+      "group": "ni",
       "department": "Allier",
       "constituency": 2,
       "profession": "Chauffeur-livreur",
@@ -1982,6 +1970,18 @@
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA794982"
     },
     {
+      "id": "796046",
+      "firstName": "Isabelle",
+      "lastName": "Delyon",
+      "aliases": [],
+      "group": "rn",
+      "department": "Var",
+      "constituency": 7,
+      "profession": "Expert-Comptable retraitée",
+      "difficulty": 3,
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA796046"
+    },
+    {
       "id": "330909",
       "firstName": "Vincent",
       "lastName": "Descoeur",
@@ -2150,6 +2150,18 @@
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA795200"
     },
     {
+      "id": "642905",
+      "firstName": "David",
+      "lastName": "Duizidou-Agest",
+      "aliases": [],
+      "group": "liot",
+      "department": "Pyrénées-Atlantiques",
+      "constituency": 3,
+      "profession": "Infirmier",
+      "difficulty": 3,
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA642905"
+    },
+    {
       "id": "870009",
       "firstName": "Lionel",
       "lastName": "Duparay",
@@ -2280,6 +2292,18 @@
       "profession": "(33) - Cadre de la fonction publique",
       "difficulty": 2,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA842195"
+    },
+    {
+      "id": "793840",
+      "firstName": "Caroline",
+      "lastName": "Estève Devaux",
+      "aliases": [],
+      "group": "rn",
+      "department": "Gard",
+      "constituency": 2,
+      "profession": null,
+      "difficulty": 3,
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA793840"
     },
     {
       "id": "841621",
@@ -2550,7 +2574,7 @@
       "firstName": "Alix",
       "lastName": "Fruchon",
       "aliases": [],
-      "group": "dr",
+      "group": "liot",
       "department": "Indre",
       "constituency": 2,
       "profession": "Juriste",
@@ -2625,7 +2649,7 @@
       "group": "rn",
       "department": "Gard",
       "constituency": 6,
-      "profession": "Sans profession déclarée",
+      "profession": "Commerçante",
       "difficulty": 3,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA841079"
     },
@@ -2680,7 +2704,7 @@
     {
       "id": "642734",
       "firstName": "Éric",
-      "lastName": "Gérard",
+      "lastName": "Gerard",
       "aliases": [],
       "group": "liot",
       "department": "Eure-et-Loir",
@@ -3062,18 +3086,6 @@
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA842013"
     },
     {
-      "id": "1592",
-      "firstName": "David",
-      "lastName": "Habib",
-      "aliases": [],
-      "group": "liot",
-      "department": "Pyrénées-Atlantiques",
-      "constituency": 3,
-      "profession": "Cadre",
-      "difficulty": 1,
-      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA1592"
-    },
-    {
       "id": "841471",
       "firstName": "Stéphane",
       "lastName": "Hablot",
@@ -3105,7 +3117,7 @@
       "group": "soc",
       "department": "Rhône",
       "constituency": 6,
-      "profession": null,
+      "profession": "Assistante familiale",
       "difficulty": 3,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA794910"
     },
@@ -3282,7 +3294,7 @@
       "firstName": "Sébastien",
       "lastName": "Huyghe",
       "aliases": [],
-      "group": "epr",
+      "group": "dr",
       "department": "Nord",
       "constituency": 5,
       "profession": "Notaire",
@@ -3498,7 +3510,7 @@
       "firstName": "Fatiha",
       "lastName": "Keloua Hachi",
       "aliases": [],
-      "group": "soc",
+      "group": "ecos",
       "department": "Seine-Saint-Denis",
       "constituency": 8,
       "profession": "Professeur, profession scientifique",
@@ -3924,6 +3936,18 @@
       "profession": "(12) - Agriculteur sur moyenne exploitation",
       "difficulty": 3,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA840857"
+    },
+    {
+      "id": "793644",
+      "firstName": "Laurent",
+      "lastName": "Leclercq",
+      "aliases": [],
+      "group": "dem",
+      "department": "Eure-et-Loir",
+      "constituency": 4,
+      "profession": "Cadre technique dans l'agriculture",
+      "difficulty": 3,
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA793644"
     },
     {
       "id": "335612",
@@ -4449,7 +4473,7 @@
       "group": "epr",
       "department": "Gironde",
       "constituency": 1,
-      "profession": "Sans profession déclarée",
+      "profession": "Cadre des ressources humaines",
       "difficulty": 3,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA793944"
     },
@@ -4608,18 +4632,6 @@
       "profession": "(37) - Cadre administratif et commercial d'entreprise",
       "difficulty": 3,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA841931"
-    },
-    {
-      "id": "719436",
-      "firstName": "Nicolas",
-      "lastName": "Meizonnet",
-      "aliases": [],
-      "group": "rn",
-      "department": "Gard",
-      "constituency": 2,
-      "profession": "Ingénieur en informatique",
-      "difficulty": 2,
-      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA719436"
     },
     {
       "id": "719338",
@@ -6708,18 +6720,6 @@
       "profession": "Fonctionnaire de catégorie A",
       "difficulty": 1,
       "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA607090"
-    },
-    {
-      "id": "331582",
-      "firstName": "Philippe",
-      "lastName": "Vigier",
-      "aliases": [],
-      "group": "dem",
-      "department": "Eure-et-Loir",
-      "constituency": 4,
-      "profession": "Biologiste A.I.H.P.",
-      "difficulty": 1,
-      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/deputes/PA331582"
     },
     {
       "id": "719512",
